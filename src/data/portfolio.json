@@ -1,0 +1,129 @@
+{
+  "profile": {
+    "fullName": "Aryan Sharma",
+    "role": "Software Engineer · AI/ML",
+    "email": "arh.sharma2003@gmail.com",
+    "phone": "+91-8887815624",
+    "location": "Noida, India"
+  },
+  "social": [
+    {
+      "label": "Email",
+      "url": "mailto:arh.sharma2003@gmail.com",
+      "icon": "email"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/aryann1001",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/aryann1001/",
+      "icon": "linkedin"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Portfolio",
+    "tagline": "I build reliable AI systems and production backends.",
+    "subtitle": "From RAG and LangGraph to PySpark and enterprise data platforms — I focus on measurable impact, clean architecture, and shipping software that teams trust."
+  },
+  "about": {
+    "paragraphs": [
+      "B.Tech in Computer Science Engineering from IIT Dharwad (CPI: 8.16).",
+      "Focused on AI/ML systems, LLM applications, RAG pipelines, and production-grade backend engineering.",
+      "Hands-on with LangChain, HuggingFace, FastAPI, Docker, Azure, and data platforms for scalable enterprise workflows."
+    ],
+    "quickFacts": [
+      {
+        "label": "Location",
+        "value": "Noida, India"
+      },
+      {
+        "label": "Education",
+        "value": "IIT Dharwad, B.Tech CSE (2021–25)"
+      },
+      {
+        "label": "Focus",
+        "value": "AI/ML, LLMs, data engineering"
+      }
+    ]
+  },
+  "skills": [
+    { "name": "Python", "category": "Languages" },
+    { "name": "C++", "category": "Languages" },
+    { "name": "FastAPI", "category": "Backend" },
+    { "name": "LangChain", "category": "AI/ML" },
+    { "name": "LangGraph", "category": "AI/ML" },
+    { "name": "RAG", "category": "AI/ML" },
+    { "name": "PySpark", "category": "Data" },
+    { "name": "Docker", "category": "DevOps" },
+    { "name": "Azure", "category": "Cloud" },
+    { "name": "PostgreSQL", "category": "Data" }
+  ],
+  "projects": [
+    {
+      "id": "sparky",
+      "title": "Sparky — Mental Health Chatbot",
+      "description": "Multi-agent mental health assistant with LangGraph, Gemini, emotion detection, risk assessment, and crisis-aware responses.",
+      "tech": ["LangGraph", "Gemini", "NLP", "Python"],
+      "date": "May 2025",
+      "featured": true
+    },
+    {
+      "id": "enterprise-knowledge",
+      "title": "AI-Powered Enterprise Knowledge Agent",
+      "description": "Document intelligence with Flask, Gemini, FAISS, and hybrid search; compliance automation and retention workflows.",
+      "repoUrl": "https://github.com/aryann1001",
+      "tech": ["Flask", "FAISS", "Gemini", "Python"],
+      "date": "April 2025",
+      "featured": true
+    },
+    {
+      "id": "intelligent-evaluator",
+      "title": "Intelligent Evaluator",
+      "description": "Adaptive assessment platform with LLM question generation, MCP architecture, and semantic grading.",
+      "repoUrl": "https://github.com/aryann1001",
+      "tech": ["Streamlit", "LLM", "Docker", "Python"],
+      "date": "March 2025",
+      "featured": true
+    },
+    {
+      "id": "food-chatbot",
+      "title": "Food Delivery Chatbot",
+      "description": "Dialogflow + FastAPI chatbot with intent management and web UI for orders and support.",
+      "repoUrl": "https://github.com/aryann1001",
+      "tech": ["Dialogflow", "FastAPI", "NLP"],
+      "date": "April 2024",
+      "featured": false
+    }
+  ],
+  "experience": [
+    {
+      "company": "MAQ Software",
+      "title": "Software Engineer 1",
+      "period": "June 2025 – Present",
+      "location": "Noida, On-site",
+      "bullets": [
+        "Built and optimized Databricks-focused APIs with asynchronous database workflows for automated summaries and data processing.",
+        "Implemented LangGraph-based optimization and AI-powered notebook transformation in medallion architecture, reducing manual effort by 70%.",
+        "Contributed to enterprise ETL with PySpark and Spark SQL, ingesting SAP HANA, AS400, and Centurion data into Microsoft Fabric."
+      ]
+    },
+    {
+      "company": "Dvara Solutions",
+      "title": "AI/ML Intern",
+      "period": "May 2024 – April 2025",
+      "location": "Remote",
+      "bullets": [
+        "Developed a knowledge-graph-powered RAG assistant for bank loan eligibility with context-aware responses.",
+        "Built an API pipeline for transcription, translation, and summarization using GCP, Gemini, and Azure.",
+        "Integrated multilingual ASR into the SARATHI voice-enabled chatbot for rural financial users."
+      ]
+    }
+  ],
+  "contact": {
+    "headline": "Let’s connect",
+    "availability": "Open to software engineering and AI/ML opportunities."
+  }
+}

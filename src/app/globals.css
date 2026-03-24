@@ -1,26 +1,70 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+html {
+  scroll-behavior: smooth;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
+:root {
+  --background: #050508;
+  --foreground: #e4e4e7;
+}
+
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-image:
+    radial-gradient(ellipse 100% 80% at 50% -30%, rgba(45, 212, 191, 0.14), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 100% 10%, rgba(139, 92, 246, 0.11), transparent 50%),
+    radial-gradient(ellipse 55% 45% at -5% 40%, rgba(56, 189, 248, 0.08), transparent 45%),
+    linear-gradient(180deg, #050508 0%, #08080f 40%, #050508 100%);
+  background-attachment: fixed;
+}
+
+/* Subtle grid overlay */
+.bg-page-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 85% 70% at 50% 20%, black 20%, transparent 75%);
+}
+
+.glass-panel {
+  @apply border border-white/[0.08] bg-zinc-950/40 backdrop-blur-xl backdrop-saturate-150;
+}
+
+.glass-card {
+  @apply border border-white/[0.06] bg-gradient-to-br from-zinc-900/80 to-zinc-950/90 backdrop-blur-sm;
+}
+
+.text-gradient-hero {
+  @apply bg-gradient-to-br from-white via-zinc-100 to-zinc-400 bg-clip-text text-transparent;
+}
+
+.text-gradient-accent {
+  @apply bg-gradient-to-r from-teal-300 via-emerald-200 to-cyan-300 bg-clip-text text-transparent;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-teal-500 to-emerald-500 px-5 py-3 text-sm font-semibold text-zinc-950 shadow-glow transition hover:brightness-110 hover:shadow-lg active:scale-[0.98];
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] px-5 py-3 text-sm font-semibold text-zinc-200 backdrop-blur-sm transition hover:border-teal-500/35 hover:bg-teal-500/10 hover:text-white;
+}
+
+.chip {
+  @apply inline-flex items-center rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 text-xs font-medium text-zinc-200 shadow-sm transition duration-200 hover:border-teal-400/40 hover:bg-teal-500/10 hover:text-teal-100;
+}
+
+.chip-active {
+  @apply border-teal-400/45 bg-gradient-to-r from-teal-500/20 to-emerald-500/15 text-teal-100 shadow-md;
 }
