@@ -19,7 +19,7 @@
     },
     {
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/aryann1001/",
+      "url": "https://www.linkedin.com/in/aryan-sharma-98ab97223/",
       "icon": "linkedin"
     }
   ],
@@ -41,11 +41,11 @@
       },
       {
         "label": "Education",
-        "value": "IIT Dharwad, B.Tech CSE (2021–25)"
+        "value": "IIT Dharwad, B.Tech CSE (2021-25)"
       },
       {
         "label": "Focus",
-        "value": "AI/ML, LLMs, data engineering"
+        "value": "AI/ML, LLMs, Data Engineering"
       }
     ]
   },
@@ -66,6 +66,8 @@
       "id": "sparky",
       "title": "Sparky — Mental Health Chatbot",
       "description": "Multi-agent mental health assistant with LangGraph, Gemini, emotion detection, risk assessment, and crisis-aware responses.",
+      "repoUrl": "https://github.com/aryann1001/AI-Powered-MentalHealth-Chatbot",
+      "demoUrl": "https://sparky-mentalhealth-chatbot.streamlit.app/",
       "tech": ["LangGraph", "Gemini", "NLP", "Python"],
       "date": "May 2025",
       "featured": true
@@ -74,7 +76,7 @@
       "id": "enterprise-knowledge",
       "title": "AI-Powered Enterprise Knowledge Agent",
       "description": "Document intelligence with Flask, Gemini, FAISS, and hybrid search; compliance automation and retention workflows.",
-      "repoUrl": "https://github.com/aryann1001",
+      "repoUrl": "https://github.com/aryann1001/AI-Powered-Enterprise-Knowledge-Agent",
       "tech": ["Flask", "FAISS", "Gemini", "Python"],
       "date": "April 2025",
       "featured": true
@@ -83,7 +85,8 @@
       "id": "intelligent-evaluator",
       "title": "Intelligent Evaluator",
       "description": "Adaptive assessment platform with LLM question generation, MCP architecture, and semantic grading.",
-      "repoUrl": "https://github.com/aryann1001",
+      "repoUrl": "https://github.com/aryann1001/AI-Intelligent-Evaluator",
+      "demoUrl": "https://edu-evaluator.streamlit.app/",
       "tech": ["Streamlit", "LLM", "Docker", "Python"],
       "date": "March 2025",
       "featured": true
@@ -92,7 +95,7 @@
       "id": "food-chatbot",
       "title": "Food Delivery Chatbot",
       "description": "Dialogflow + FastAPI chatbot with intent management and web UI for orders and support.",
-      "repoUrl": "https://github.com/aryann1001",
+      "repoUrl": "https://github.com/aryann1001/Food-Delivery-ChatBot",
       "tech": ["Dialogflow", "FastAPI", "NLP"],
       "date": "April 2024",
       "featured": false
@@ -102,7 +105,7 @@
     {
       "company": "MAQ Software",
       "title": "Software Engineer 1",
-      "period": "June 2025 – Present",
+      "period": "June 2025 -Present",
       "location": "Noida, On-site",
       "bullets": [
         "Built and optimized Databricks-focused APIs with asynchronous database workflows for automated summaries and data processing.",
@@ -113,7 +116,7 @@
     {
       "company": "Dvara Solutions",
       "title": "AI/ML Intern",
-      "period": "May 2024 – April 2025",
+      "period": "May 2024 - April 2025",
       "location": "Remote",
       "bullets": [
         "Developed a knowledge-graph-powered RAG assistant for bank loan eligibility with context-aware responses.",
@@ -123,7 +126,7 @@
     }
   ],
   "contact": {
-    "headline": "Let’s connect",
+    "headline": "Let's connect",
     "availability": "Open to software engineering and AI/ML opportunities."
   }
 }
