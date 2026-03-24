@@ -56,16 +56,21 @@ If the error continues, add the project folder to **Windows Security → Virus &
 
 4. **Framework**  
    Vercel should detect **Next.js**. Defaults are fine:
-   - **Build Command:** `next build` (default)
-   - **Output:** handled by Next.js (no manual output directory)
+   - **Root Directory:** repo root ( `./` ) only if `package.json` is at the root. If the app lives in a subfolder (e.g. `portfolio_updated/`), set Root Directory to that folder.
+   - **Build Command:** use **`npm run build`** or **`next build`** — one command only, not a combined hint string.
+   - **Output Directory:** leave the default (**Next.js default**); do not set a custom `out` path unless you know you need it.
+   - **Install Command:** leave default (**npm install** unless you use pnpm/yarn).
 
-5. **Environment variables**  
+5. **Security (Vercel blocks old Next.js)**  
+   Vercel rejects builds affected by [CVE-2025-66478](https://nextjs.org/blog/security-update-2025-12-11). This project uses a **patched** Next.js 15.3.x (**≥ 15.3.6**; current lockfile target is **15.3.9**). After upgrading, commit `package.json` and `package-lock.json` and redeploy.
+
+6. **Environment variables**  
    You can leave this empty for the JSON-only portfolio. Add keys here only if you later use `.env` in code.
 
-6. **Deploy**  
+7. **Deploy**  
    Click **Deploy**. After the first deploy, every push to your main branch triggers a new deployment.
 
-7. **Custom domain (optional)**  
+8. **Custom domain (optional)**  
    In the project on Vercel: **Settings → Domains** → add your domain and follow the DNS instructions.
 
 Your live URL will look like `https://<project-name>.vercel.app`.
